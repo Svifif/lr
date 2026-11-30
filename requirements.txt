@@ -1,0 +1,8 @@
+# Проверенный набор библиотек: Ubuntu 24.04, Python 3.12.3.
+# HiGHS поставляется внутри scipy (scipy.optimize.linprog / milp).
+# Установка: python3 -m pip install -r requirements.txt
+numpy==1.26.4
+scipy==1.11.4
+pandas==2.1.4
+matplotlib==3.6.3
+networkx==2.8.8

@@ -1,0 +1,44 @@
+Running HiGHS 1.2.0 [date: 2021-07-09, git hash: n/a]
+Copyright (c) 2022 ERGO-Code under MIT licence terms
+Presolving model
+1074 rows, 2024 cols, 17192 nonzeros
+1027 rows, 2024 cols, 17759 nonzeros
+Objective function is integral with scale 20
+
+Solving MIP model with:
+   1027 rows
+   2024 cols (1992 binary, 0 integer, 32 implied int., 0 continuous)
+   17759 nonzeros
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+     Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.1s
+ R       0       0         0   0.00%   12045.691683    60055.15          79.94%        0      0      0      2053     0.3s
+ C       0       0         0   0.00%   12053.292527    57049.25          78.87%     1269     70      0      5508     1.2s
+ L       0       0         0   0.00%   12055.174465    12056.8            0.01%     5530    117      0      8439     7.3s
+
+1.6% inactive integer columns, restarting
+Model after restart has 995 rows, 1967 cols (1961 bin., 0 int., 6 impl., 0 cont.), and 16346 nonzeros
+
+         0       0         0   0.00%   12055.252534    12056.8            0.01%       52      0      0     12406     7.7s
+         0       0         0   0.00%   12055.446942    12056.8            0.01%       52     23      4     15355     8.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      12056.8
+  Dual bound        12055.6
+  Gap               0.00995% (tolerance: 0.01%)
+  Solution status   feasible
+                    12056.8 (objective)
+                    0 (bound viol.)
+                    3.13749026759e-13 (int. viol.)
+                    0 (row viol.)
+  Timing            8.22 (total)
+                    0.15 (presolve)
+                    0.00 (postsolve)
+  Nodes             1
+  LP iterations     15416 (total)
+                    0 (strong br.)
+                    6791 (separation)
+                    3623 (heuristics)

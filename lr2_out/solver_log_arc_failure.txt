@@ -1,0 +1,16 @@
+Running HiGHS 1.2.0 [date: 2021-07-09, git hash: n/a]
+Copyright (c) 2022 ERGO-Code under MIT licence terms
+Presolving model
+9 rows, 19 cols, 36 nonzeros
+8 rows, 17 cols, 33 nonzeros
+Presolve : Reductions: rows 8(-2); columns 17(-7); elements 33(-15)
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     1.5313958805e+04 Pr: 5(547) 0s
+          7     4.0351414757e+04 Pr: 0(0) 0s
+Solving the original LP from the solution after postsolve
+Model   status      : Optimal
+Simplex   iterations: 7
+Objective value     :  4.0351414757e+04
+HiGHS run time      :          0.00

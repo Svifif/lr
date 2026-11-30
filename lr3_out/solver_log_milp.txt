@@ -1,0 +1,38 @@
+Running HiGHS 1.2.0 [date: 2021-07-09, git hash: n/a]
+Copyright (c) 2022 ERGO-Code under MIT licence terms
+Presolving model
+1142 rows, 2620 cols, 22780 nonzeros
+1142 rows, 2620 cols, 23540 nonzeros
+Objective function is integral with scale 20
+
+Solving MIP model with:
+   1142 rows
+   2620 cols (2620 binary, 0 integer, 0 implied int., 0 continuous)
+   23540 nonzeros
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+     Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.1s
+         0       0         0   0.00%   34.02933901     inf                  inf        0      0      3      5085     0.8s
+         0       0         0   0.00%   44.83286184     inf                  inf     4669    136    136     20589     5.9s
+ L       0       0         0   0.00%   46.97624334     47                 0.05%     4912    133    195     30570    11.2s
+
+Solving report
+  Status            Optimal
+  Primal bound      47
+  Dual bound        47
+  Gap               0% (tolerance: 0.01%)
+  Solution status   feasible
+                    47 (objective)
+                    0 (bound viol.)
+                    7.52731210696e-14 (int. viol.)
+                    0 (row viol.)
+  Timing            11.21 (total)
+                    0.05 (presolve)
+                    0.00 (postsolve)
+  Nodes             1
+  LP iterations     31240 (total)
+                    0 (strong br.)
+                    25485 (separation)
+                    670 (heuristics)
